@@ -1,0 +1,40 @@
+{
+  "projects": [
+    {
+      "name": "tradingview-charts",
+      "path": "~/Software/dev/tradingview-charts",
+      "enabled": true
+    },
+    {
+      "name": "ib-yard",
+      "path": "~/Software/dev/ib-yard",
+      "enabled": true
+    },
+    {
+      "name": "service-monitor",
+      "path": "~/Software/dev/service-monitor",
+      "enabled": true
+    },
+    {
+      "name": "trading-workflows",
+      "path": "~/Software/dev/trading-workflows",
+      "enabled": true
+    },
+    {
+      "name": "network-admin",
+      "path": "~/Software/dev/network-admin",
+      "enabled": true
+    }
+  ],
+  "adapters": {
+    "claude-code": {
+      "adapter": "passthrough",
+      "output_dir": "~/.claude"
+    },
+    "openrouter": {
+      "adapter": "openrouter",
+      "output_dir": "~/.openrouter-agent",
+      "enabled": false
+    }
+  }
+}
